@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.bonnyatole.omarchy-ftp",
+  "name": "FTP Client",
+  "version": "0.6.1",
+  "author": "bonnyatole",
+  "license": "MIT",
+  "description": "Two-pane FTP/FTPS client: your files on the left, the server on the right. Copy, move, rename, delete and create folders.",
+  "kinds": ["overlay"],
+  "keepLoaded": true,
+  "entryPoints": { "overlay": "Panel.qml" }
+}
